@@ -1,22 +1,25 @@
 <!--
-  GitHub profile README for h0rnet-1101 (H0RNET).
+  GitHub profile README for h0rnet-1101 (Mario Đukić).
   Theme: H0RNET "Black & Amber" — mirrors h0rnet.eu.
-  This file renders on https://github.com/h0rnet-1101
+  Content follows the CV (01_CV/_source/Mario_Dukic_CV_EN_n8n.html).
 -->
 
 <div align="center">
 
-<img src="assets/h0rnet-logo.png" width="300" alt="H0RNET Cybersecurity" />
+<img src="assets/h0rnet-logo.png" width="260" alt="H0RNET" />
 
-<h2>OSINT &nbsp;·&nbsp; Penetration Testing &nbsp;·&nbsp; Digital Forensics</h2>
+<h2>Mario Đukić</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=FFB020&center=true&vCenter=true&width=640&lines=H0RNET+%E2%80%94+authorised+security+%26+OSINT;European+security+%26+digital+forensics;A+finding+nobody+can+fix+is+a+complaint." alt="H0RNET — authorised security & OSINT" />
+<h3>Security Engineer &nbsp;·&nbsp; AI &amp; Agent Security &nbsp;·&nbsp; Penetration Testing</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=FFB020&center=true&vCenter=true&width=680&lines=I+build+LLM+agents+and+then+try+to+break+them.;What+can+the+agent+reach%3F+Who+decides%3F;A+finding+nobody+can+fix+is+a+complaint." alt="I build LLM agents and then try to break them." />
 
 <br/>
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-14171C?style=for-the-badge&logo=linkedin&logoColor=4FA8FF)](https://www.linkedin.com/in/mario-dukic-h0rnet/)
 [![Website](https://img.shields.io/badge/h0rnet.eu-FFB020?style=for-the-badge&logo=firefoxbrowser&logoColor=07080A)](https://h0rnet.eu)
-[![Contact](https://img.shields.io/badge/info@h0rnet.eu-14171C?style=for-the-badge&logo=maildotru&logoColor=FFB020)](mailto:info@h0rnet.eu)
-[![Based in EU](https://img.shields.io/badge/Based_in-European_Union-2FD08A?style=for-the-badge&logo=europeanunion&logoColor=07080A)](https://h0rnet.eu)
+[![Email](https://img.shields.io/badge/info@h0rnet.eu-14171C?style=for-the-badge&logo=maildotru&logoColor=FFB020)](mailto:info@h0rnet.eu)
+[![Open to work](https://img.shields.io/badge/Open_to-remote_roles-2FD08A?style=for-the-badge&labelColor=07080A)](https://www.linkedin.com/in/mario-dukic-h0rnet/)
 
 </div>
 
@@ -25,71 +28,118 @@
 ### `~/whoami`
 
 ```bash
-mario   ·  "h0rnet" / "blackkat"
-Base    : European Union
-Field   : Authorised penetration testing · OSINT investigations · digital forensics
-Promise : NDA-backed · GDPR-compliant · reported to NIST and OWASP standards
-Contact : info@h0rnet.eu · h0rnet.eu
-Motto   : "A finding nobody can reproduce is an opinion.
-           A finding nobody can fix is a complaint. I ship neither."
+name     : Mario Đukić  ·  "h0rnet"
+base     : Stuttgart region, Germany  ·  EU citizen  ·  remote
+focus    : AI & agent security · penetration testing · detection & monitoring
+certs    : CLLMSE · eJPT · CEH   (ISC2 CC in progress)
+languages: Croatian · English (C1) · German (B1–B2) · Italian (B1–B2)
 ```
 
-**H0RNET** runs authorised offensive security assessments, traces what attackers left behind, and turns both into a report your engineers can actually act on. No theatre, no unreproducible findings — just scoped, evidence-backed work you can fix.
+I started in network and system security and social-engineering testing in Croatia, then ran networks as an administrator in Germany. For the last five years I led a team at a large construction company, and in my own time I kept doing security work, mostly on LLM agents. I build them and then try to break them.
+
+When I look at a system I ask three things: **what can this agent or integration reach, how would someone abuse it** (prompt injection, a key with too much scope, leaked credentials), **and which control stops that.** I like to prove a finding with a working PoC and then write the fix.
 
 ---
 
-### `~/focus`
+### `~/projects`
+
+> Built in my own time. The repositories are private; I'm happy to do a live walkthrough.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**🎯 Offensive Security**
+#### 👁️ CAT EYE
+**AI security operations platform**
 
-Authorised penetration testing of web apps, networks, and infrastructure. Scoped engagements, reproducible exploits, actionable remediation.
+14 LLM agents investigate incidents, but they can only *propose* actions. A deterministic policy engine and a human decide what actually runs.
+
+- Agent permissions: contract-bound agents, read-only tenant-scoped data, tool allow-lists, re-check at approval time
+- Detection: own Sigma evaluator, threshold/sequence rules, parsers for auditd, Sysmon, Zeek, Suricata
+- Hardened MCP server: per-call key checks, per-tool permissions, rate limits, DNS-rebinding protection, full audit
+- Signed Linux/Windows sensors, hash-chained audit log, SBOM + cosign-signed releases
+
+`Python` `FastAPI` `PostgreSQL` `Redis` `NATS` `React` `Docker`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**🔎 OSINT**
+#### 🏗️ BAUARBEITER·AI
+**Local-first AI agent for construction estimating**
 
-Open-source intelligence investigations — people, assets, infrastructure, and exposure mapping from public evidence.
+Built from what I did by hand for five years on construction sites: estimating, quotes, site measurement (*Aufmaß*) and post-calculation.
+
+- The LLM never calculates: all math in a `Decimal` engine
+- Grounding check rejects any number that didn't come from a tool
+- Missing data is flagged (`FEHLT`), never guessed
+- Document and MCP content is treated as data, never as instructions; nothing leaves without human approval
+
+`Python` `FastAPI` `llama.cpp` `React` `Docker`
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**🧩 Digital Forensics**
+#### 🌐 Browser MCP Bridge
+**Letting AI agents drive a real browser, safely**
 
-Incident forensics and artifact analysis — tracing what happened, when, and how, with a defensible evidence trail.
+- Off by default; the user connects it explicitly
+- One token and one tab group per agent; agents only touch tabs they opened
+- Host allowlist on every action; loopback-only binding
+- Password fields never returned; uploads only from approved directories
+
+`Node.js` `MCP` `Chromium MV3` `CDP`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🐝 FLARY &amp; LOCALY
+**AI agents for pentesting and local models**
+
+- **FLARY:** terminal agent for *authorised* pentests: scope gate that refuses out-of-scope targets, approval between phases, findings ledger. Also used to test LLM guardrails across providers.
+- **LOCALY:** local agent on llama.cpp where every plugin, MCP server and skill is off by default; when it's off, the model doesn't even see its tools.
+
+`TypeScript` `llama.cpp`
 
 </td>
 </tr>
 </table>
 
+**🔬 h0rnet.eu lab:** web/API (OWASP WSTG), network, wireless and Active Directory pentesting in my own lab. Findings rated with CVSS v3.1 and mapped to MITRE ATT&CK. OSINT, DFIR exercises, YARA and Sigma rules.
+
+---
+
+### `~/certifications`
+
+| | Certification | Issuer |
+|---|---|---|
+| 2026 | **CLLMSE**: Certified LLM Security Expert | Red Team Leaders |
+| 2026 | **eJPT**: Junior Penetration Tester · [verify](https://certs.ine.com/186403342) | INE |
+| 2026 | Getting Started with Cybersecurity | IBM SkillsBuild |
+| 2017 | **CEH**: Certified Ethical Hacker | EC-Council |
+| in progress | ISC2 Certified in Cybersecurity (CC) | ISC2 |
+
 ---
 
 ### `~/arsenal`
 
+![Python](https://img.shields.io/badge/Python-07080A?style=flat-square&logo=python&logoColor=FFB020)
+![TypeScript](https://img.shields.io/badge/TypeScript-07080A?style=flat-square&logo=typescript&logoColor=FFB020)
+![Node.js](https://img.shields.io/badge/Node.js-07080A?style=flat-square&logo=nodedotjs&logoColor=FFB020)
+![Bash](https://img.shields.io/badge/Bash-07080A?style=flat-square&logo=gnubash&logoColor=FFB020)
 ![Linux](https://img.shields.io/badge/Linux-07080A?style=flat-square&logo=linux&logoColor=FFB020)
 ![Kali](https://img.shields.io/badge/Kali_Linux-07080A?style=flat-square&logo=kalilinux&logoColor=FFB020)
-![Bash](https://img.shields.io/badge/Bash-07080A?style=flat-square&logo=gnubash&logoColor=FFB020)
-![Python](https://img.shields.io/badge/Python-07080A?style=flat-square&logo=python&logoColor=FFB020)
-![Rust](https://img.shields.io/badge/Rust-07080A?style=flat-square&logo=rust&logoColor=FFB020)
-![Node.js](https://img.shields.io/badge/Node.js-07080A?style=flat-square&logo=nodedotjs&logoColor=FFB020)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-07080A?style=flat-square&logo=burpsuite&logoColor=FFB020)
-![Wireshark](https://img.shields.io/badge/Wireshark-07080A?style=flat-square&logo=wireshark&logoColor=FFB020)
 ![nmap](https://img.shields.io/badge/nmap-07080A?style=flat-square&logo=nmap&logoColor=FFB020)
+![Wireshark](https://img.shields.io/badge/Wireshark-07080A?style=flat-square&logo=wireshark&logoColor=FFB020)
 ![Docker](https://img.shields.io/badge/Docker-07080A?style=flat-square&logo=docker&logoColor=FFB020)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-07080A?style=flat-square&logo=postgresql&logoColor=FFB020)
 ![Git](https://img.shields.io/badge/Git-07080A?style=flat-square&logo=git&logoColor=FFB020)
 
----
+<sub>Also: Metasploit · Impacket · BloodHound · Nuclei · ZAP · Sigma · YARA · Sysmon · Zeek · Suricata · Volatility · Autopsy · Prometheus/Grafana · OpenTelemetry</sub>
 
-### `~/standards`
-
-![NDA](https://img.shields.io/badge/NDA-backed-FFB020?style=flat-square&labelColor=07080A)
-![GDPR](https://img.shields.io/badge/GDPR-compliant-2FD08A?style=flat-square&labelColor=07080A)
-![NIST](https://img.shields.io/badge/reported_to-NIST-4FA8FF?style=flat-square&labelColor=07080A)
-![OWASP](https://img.shields.io/badge/reported_to-OWASP-E0334B?style=flat-square&labelColor=07080A)
+<sub>Methods: OWASP Top 10 / WSTG · PTES · NIST SP 800-115 · MITRE ATT&CK · CVSS v3.1 · ISO 27001 / NIS2 basics</sub>
 
 ---
 
@@ -110,11 +160,11 @@ Incident forensics and artifact analysis — tracing what happened, when, and ho
 
 <div align="center">
 
-**Let's work together** — authorised assessments, OSINT, and forensics.
+**Looking for a remote role in AI security, penetration testing or security engineering.**
 
-[**h0rnet.eu**](https://h0rnet.eu) · [info@h0rnet.eu](mailto:info@h0rnet.eu) · [@h0rnet-1101](https://github.com/h0rnet-1101)
+[LinkedIn](https://www.linkedin.com/in/mario-dukic-h0rnet/) · [h0rnet.eu](https://h0rnet.eu) · [info@h0rnet.eu](mailto:info@h0rnet.eu)
 
-<sub>🐝 Part of the H0RNET system · Authorised testing only · © 2026 H0RNET</sub>
+<sub>🐝 Authorised testing only · © 2026 Mario Đukić</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB020,40:14171C,100:07080A&height=90&section=footer" alt="" width="100%" />
 
