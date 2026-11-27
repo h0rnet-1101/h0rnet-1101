@@ -27,6 +27,7 @@
 name     : mario  ·  "h0rnet" / "blackkat"
 base     : Stuttgart region, Germany  ·  EU citizen  ·  remote
 focus    : AI & agent security · penetration testing · detection & monitoring
+favourite: Python 🐍
 certs    : CLLMSE · eJPT · CEH   (ISC2 CC in progress)
 languages: Croatian · English (C1) · German (B1–B2) · Italian (B1–B2)
 ```
@@ -106,6 +107,29 @@ Built from what I did by hand for five years on construction sites: estimating, 
 
 ---
 
+### `~/python` 🐍
+
+Python is my favourite language and the one I build everything serious in. My two main projects together have **~68,000 lines of Python**.
+
+```python
+# simplified from CAT EYE: deterministic core, the LLM only proposes
+def decide(action: ProposedAction, policy: Policy) -> Decision:
+    level = policy.impact_level(action)        # L0–L3, never decided by the model
+    if level >= L3 or action.is_destructive:
+        return Decision.require_human(action)  # machines never approve
+    return Decision.allow(action) if policy.allows(action) else Decision.deny(action)
+```
+
+| What | How |
+|---|---|
+| **Backends & APIs** | FastAPI, async, Pydantic, SQLAlchemy + Alembic, PostgreSQL/pgvector, Redis, NATS |
+| **Security tooling** | Sigma/YARA engines, log parsers (auditd, Sysmon, Zeek, Suricata), Ed25519 signing, hash-chained audit logs, recon & PoC scripts |
+| **AI / LLM** | agent runtimes, tool calling, MCP servers, grounding validators, OpenAI / Anthropic / llama.cpp backends |
+| **Exact math** | `decimal.Decimal` calculation engine with a safe formula parser (no `eval`) |
+| **Quality** | uv workspaces, pytest (unit, integration, headless E2E), ruff, mypy, bandit, pip-audit, Nuitka builds |
+
+---
+
 ### `~/certifications`
 
 | | Certification | Issuer |
@@ -120,7 +144,7 @@ Built from what I did by hand for five years on construction sites: estimating, 
 
 ### `~/arsenal`
 
-![Python](https://img.shields.io/badge/Python-07080A?style=flat-square&logo=python&logoColor=FFB020)
+![Python](https://img.shields.io/badge/Python_🐍_favourite-FFB020?style=flat-square&logo=python&logoColor=07080A)
 ![TypeScript](https://img.shields.io/badge/TypeScript-07080A?style=flat-square&logo=typescript&logoColor=FFB020)
 ![Node.js](https://img.shields.io/badge/Node.js-07080A?style=flat-square&logo=nodedotjs&logoColor=FFB020)
 ![Bash](https://img.shields.io/badge/Bash-07080A?style=flat-square&logo=gnubash&logoColor=FFB020)
