@@ -1,25 +1,21 @@
 <!--
-  GitHub profile README for h0rnet-1101 (Mario Đukić).
+  GitHub profile README for h0rnet-1101 (H0RNET).
   Theme: H0RNET "Black & Amber" — mirrors h0rnet.eu.
-  Content follows the CV (01_CV/_source/Mario_Dukic_CV_EN_n8n.html).
 -->
 
 <div align="center">
 
 <img src="assets/h0rnet-logo.png" width="260" alt="H0RNET" />
 
-<h2>Mario Đukić</h2>
-
-<h3>Security Engineer &nbsp;·&nbsp; AI &amp; Agent Security &nbsp;·&nbsp; Penetration Testing</h3>
+<h2>Security Engineer &nbsp;·&nbsp; AI &amp; Agent Security &nbsp;·&nbsp; Penetration Testing</h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=FFB020&center=true&vCenter=true&width=680&lines=I+build+LLM+agents+and+then+try+to+break+them.;What+can+the+agent+reach%3F+Who+decides%3F;A+finding+nobody+can+fix+is+a+complaint." alt="I build LLM agents and then try to break them." />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-14171C?style=for-the-badge&logo=linkedin&logoColor=4FA8FF)](https://www.linkedin.com/in/mario-dukic-h0rnet/)
 [![Website](https://img.shields.io/badge/h0rnet.eu-FFB020?style=for-the-badge&logo=firefoxbrowser&logoColor=07080A)](https://h0rnet.eu)
 [![Email](https://img.shields.io/badge/info@h0rnet.eu-14171C?style=for-the-badge&logo=maildotru&logoColor=FFB020)](mailto:info@h0rnet.eu)
-[![Open to work](https://img.shields.io/badge/Open_to-remote_roles-2FD08A?style=for-the-badge&labelColor=07080A)](https://www.linkedin.com/in/mario-dukic-h0rnet/)
+[![Open to work](https://img.shields.io/badge/Open_to-remote_roles-2FD08A?style=for-the-badge&labelColor=07080A)](mailto:info@h0rnet.eu)
 
 </div>
 
@@ -28,7 +24,7 @@
 ### `~/whoami`
 
 ```bash
-name     : Mario Đukić  ·  "h0rnet"
+name     : mario  ·  "h0rnet" / "blackkat"
 base     : Stuttgart region, Germany  ·  EU citizen  ·  remote
 focus    : AI & agent security · penetration testing · detection & monitoring
 certs    : CLLMSE · eJPT · CEH   (ISC2 CC in progress)
@@ -162,9 +158,9 @@ Built from what I did by hand for five years on construction sites: estimating, 
 
 **Looking for a remote role in AI security, penetration testing or security engineering.**
 
-[LinkedIn](https://www.linkedin.com/in/mario-dukic-h0rnet/) · [h0rnet.eu](https://h0rnet.eu) · [info@h0rnet.eu](mailto:info@h0rnet.eu)
+[h0rnet.eu](https://h0rnet.eu) · [info@h0rnet.eu](mailto:info@h0rnet.eu)
 
-<sub>🐝 Authorised testing only · © 2026 Mario Đukić</sub>
+<sub>🐝 Authorised testing only · © 2026 H0RNET</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB020,40:14171C,100:07080A&height=90&section=footer" alt="" width="100%" />
 
